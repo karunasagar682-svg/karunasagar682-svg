@@ -1,9 +1,11 @@
 <h1 align="center">Hey there! 👋 I'm Karuna Sagar</h1>
 
-<h3 align="center">MCA Student | AI & Full-Stack Developer | Automation Enthusiast</h3>
+<h3 align="center">
+  <font color="#38BDF8">MCA Student | AI & Full-Stack Developer | Automation Enthusiast</font>
+</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Building+Intelligent+Applications;Exploring+Generative+AI+%26+AI+Agents;Full-Stack+Development+Enthusiast;Turning+Ideas+Into+Reality" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Building+Intelligent+Applications;Exploring+Generative+AI+%26+AI+Agents;Full-Stack+Development+Enthusiast;Turning+Ideas+Into+Reality" />
 </p>
 
 <p align="center">
@@ -12,10 +14,10 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/n-karuna-sagar-4a48b4361">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   <a href="https://github.com/karunasagar682-svg">
-    <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" />
+    <img src="https://img.shields.io/badge/GitHub-Follow-172554?style=for-the-badge&logo=github&logoColor=white" />
   </a>
 </p>
 
@@ -37,31 +39,31 @@
 ### 💻 Programming Languages
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,java,js" />
+  <img src="https://skillicons.dev/icons?i=python,java,js&theme=dark" />
 </p>
 
 ### 🎨 Frontend Development
 
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,react" />
+  <img src="https://skillicons.dev/icons?i=html,css,react&theme=dark" />
 </p>
 
 ### ⚙️ Backend Development
 
 <p>
-  <img src="https://skillicons.dev/icons?i=fastapi,nodejs" />
+  <img src="https://skillicons.dev/icons?i=fastapi,nodejs&theme=dark" />
 </p>
 
 ### 🗄️ Databases
 
 <p>
-  <img src="https://skillicons.dev/icons?i=mongodb,postgres" />
+  <img src="https://skillicons.dev/icons?i=mongodb,postgres&theme=dark" />
 </p>
 
 ### 🔧 Tools & Platforms
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" />
 </p>
 
 ---
@@ -89,8 +91,8 @@ A project exploring the use of AI and machine learning to identify potentially m
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=karunasagar682-svg&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=karunasagar682-svg&layout=compact&theme=tokyonight&hide_border=true" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=karunasagar682-svg&show_icons=true&theme=tokyonight&bg_color=0B1120&title_color=38BDF8&icon_color=38BDF8&text_color=CBD5E1&hide_border=true" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=karunasagar682-svg&layout=compact&theme=tokyonight&bg_color=0B1120&title_color=38BDF8&text_color=CBD5E1&hide_border=true" />
 </p>
 
 ---
@@ -98,7 +100,7 @@ A project exploring the use of AI and machine learning to identify potentially m
 ## 🔥 Contribution Streak
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=karunasagar682-svg&theme=tokyonight&hide_border=true" />
+  <img src="https://streak-stats.demolab.com?user=karunasagar682-svg&background=0B1120&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8&sideLabels=CBD5E1&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=94A3B8&hide_border=true" />
 </p>
 
 ---
@@ -106,7 +108,7 @@ A project exploring the use of AI and machine learning to identify potentially m
 ## 🏆 GitHub Trophies
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=karunasagar682-svg&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4" />
+  <img src="https://github-profile-trophy.vercel.app/?username=karunasagar682-svg&theme=algolia&no-frame=true&no-bg=true&margin-w=4" />
 </p>
 
 ---
@@ -134,7 +136,7 @@ A project exploring the use of AI and machine learning to identify potentially m
 ---
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=karunasagar682-svg&label=Profile%20Views&color=blue&style=flat" />
+  <img src="https://komarev.com/ghpvc/?username=karunasagar682-svg&label=Profile%20Views&color=0EA5E9&style=flat" />
 </p>
 
 <p align="center">
