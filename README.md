@@ -1,142 +1,220 @@
-<h1 align="center">Hey there! 👋 I'm Karuna Sagar</h1>
+<!-- ANIMATED HEADER -->
 
-<h3 align="center">MCA Student | AI & Full-Stack Developer | Automation Enthusiast</h3>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:667eea,50:764ba2,100:f64f59&height=200&section=header&text=Karuna%20Sagar&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=AI%20%7C%20Full%20Stack%20Development%20%7C%20Automation&descAlignY=60&descSize=18" />
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Building+Intelligent+Applications;Exploring+Generative+AI+%26+AI+Agents;Full-Stack+Development+Enthusiast;Turning+Ideas+Into+Reality" />
-</p>
+<div align="center">
 
-<p align="center">
-  Passionate about building intelligent applications, exploring AI technologies, and solving real-world problems through code.
-</p>
+### 👋 Hey there! Welcome to my GitHub profile.
 
-<p align="center">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=MCA+Student+%40+Atria+Institute+of+Technology;AI+%26+Full-Stack+Developer;Exploring+Generative+AI+%26+AI+Agents;Building+Intelligent+Applications;Turning+Ideas+Into+Reality" />
+
+<p>
   <a href="https://www.linkedin.com/in/n-karuna-sagar-4a48b4361">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
   <a href="https://github.com/karunasagar682-svg">
-    <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" />
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
 </p>
 
----
+<img src="https://komarev.com/ghpvc/?username=karunasagar682-svg&label=PROFILE+VIEWS&color=blueviolet&style=for-the-badge" />
 
-## 👨‍💻 About Me
-
-- 🎓 Currently pursuing MCA at Atria Institute of Technology, Bengaluru.
-- 💡 Interested in Artificial Intelligence, Generative AI, and AI Agents.
-- 🚀 Experienced in building frontend applications and backend APIs.
-- 🤖 Worked as a Prompt Engineer Intern, exploring AI models and prompt engineering.
-- 🔍 Interested in software testing, intelligent automation, and problem-solving.
-- 🌱 Always learning and exploring new technologies.
+</div>
 
 ---
 
-## 🛠️ Technical Skills
+## 🧑‍💻 About Me
 
-### 💻 Programming Languages
+```yaml
+name: Karuna Sagar
+education: MCA - Atria Institute of Technology
+location: Bengaluru, India
+role: Aspiring AI & Full-Stack Developer
 
-<p>
-  <img src="https://skillicons.dev/icons?i=python,java,js" />
-</p>
+interests:
+  - Artificial Intelligence
+  - Generative AI
+  - AI Agents
+  - Full-Stack Development
+  - Intelligent Automation
+  - Software Testing
 
-### 🎨 Frontend Development
+currently_learning:
+  - Building AI-powered applications
+  - Intelligent agent systems
+  - Backend development
+  - Workflow automation
 
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,react" />
-</p>
+goal: Build technology that solves real-world problems.
+```
 
-### ⚙️ Backend Development
+---
 
-<p>
-  <img src="https://skillicons.dev/icons?i=fastapi,nodejs" />
-</p>
+## ⚡ My Tech Arsenal
 
-### 🗄️ Databases
+<div align="center">
 
-<p>
-  <img src="https://skillicons.dev/icons?i=mongodb,postgres" />
-</p>
+### Programming Languages
 
-### 🔧 Tools & Platforms
+<img src="https://skillicons.dev/icons?i=python,java,js&theme=dark" />
 
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode" />
-</p>
+### Frontend Development
+
+<img src="https://skillicons.dev/icons?i=html,css,react&theme=dark" />
+
+### Backend Development
+
+<img src="https://skillicons.dev/icons?i=fastapi,nodejs&theme=dark" />
+
+### Databases
+
+<img src="https://skillicons.dev/icons?i=mongodb,postgres&theme=dark" />
+
+### Development Tools
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" />
+
+</div>
 
 ---
 
 ## 🚀 Featured Projects
 
-### 1. AegisTest – Intelligent Software Testing Platform
+<table>
+<tr>
+<td width="50%">
 
-An intelligent framework focused on automated test case generation, software testing, security analysis, and vulnerability detection.
+### 🛡️ AegisTest
 
-### 2. Adaptive AI Agent
+An intelligent software testing framework focused on:
 
-An AI-powered memory prototype designed to understand user information and provide context-aware responses.
+- Automated test case generation
+- Security analysis
+- Vulnerability detection
+- Failure analysis
 
-### 3. What Came Back
+**Tech:** Python, FastAPI, PostgreSQL, AI
 
-A hackathon project focused on product return recovery and supplier intelligence using AI.
+</td>
+<td width="50%">
 
-### 4. AI Fake News Detection
+### 🧠 Adaptive AI Agent
 
-A project exploring the use of AI and machine learning to identify potentially misleading news content.
+An intelligent memory prototype designed to:
+
+- Understand user information
+- Extract meaningful memories
+- Generate context-aware responses
+- Improve conversational recall
+
+**Tech:** Python, FastAPI, Gemini AI
+
+</td>
+</tr>
+
+<tr>
+<td width="50%">
+
+### 📦 What Came Back
+
+An AI-powered hackathon solution focused on:
+
+- Product return recovery
+- Supplier intelligence
+- Recovery recommendations
+- Business decision support
+
+**Tech:** React, FastAPI, Gemini AI
+
+</td>
+<td width="50%">
+
+### 🤖 AI Fake News Detection
+
+A machine learning project exploring:
+
+- News classification
+- Text analysis
+- Fake news identification
+- Intelligent predictions
+
+</td>
+</tr>
+</table>
 
 ---
 
-## 📊 GitHub Statistics
+## 📊 GitHub Analytics
 
-<p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=karunasagar682-svg&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=karunasagar682-svg&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=karunasagar682-svg&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=karunasagar682-svg&layout=compact&theme=tokyonight&hide_border=true" />
+
+</div>
 
 ---
 
 ## 🔥 Contribution Streak
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=karunasagar682-svg&theme=tokyonight&hide_border=true" />
-</p>
+<div align="center">
+
+<img width="75%" src="https://streak-stats.demolab.com?user=karunasagar682-svg&theme=tokyonight&hide_border=true&border_radius=10" />
+
+</div>
 
 ---
 
-## 🏆 GitHub Trophies
+## 📈 Contribution Activity
 
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=karunasagar682-svg&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4" />
-</p>
+<div align="center">
+
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=karunasagar682-svg&theme=tokyo-night&hide_border=true&area=true" />
+
+</div>
 
 ---
 
-## 🎯 Currently Exploring
+## 🏆 GitHub Achievements
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=karunasagar682-svg&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=1" />
+
+</div>
+
+---
+
+## 🎯 What I'm Working Towards
 
 - 🤖 Building intelligent AI agents.
-- 🧠 Developing AI-powered applications.
-- ⚡ Automating repetitive workflows.
-- 💻 Improving full-stack development skills.
-- 🔬 Exploring practical applications of Generative AI.
+- 🧠 Exploring Generative AI applications.
+- ⚡ Developing smart automation workflows.
+- 💻 Strengthening full-stack development skills.
+- 🔐 Exploring software testing and security.
+- 🚀 Turning innovative ideas into practical solutions.
 
 ---
 
-## 🤝 Let's Connect
+## 🤝 Let's Connect & Collaborate
 
-<p align="center">
-  I'm always interested in connecting with developers, exploring new technologies, and collaborating on interesting projects.
-</p>
+<div align="center">
 
-<p align="center">
-  <b>Keep Learning. Keep Building. Keep Innovating. 🚀</b>
-</p>
+I'm always open to learning, collaborating, and building something interesting with fellow developers.
 
----
+<a href="https://www.linkedin.com/in/n-karuna-sagar-4a48b4361">
+<img src="https://img.shields.io/badge/LinkedIn-Let's_Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=karunasagar682-svg&label=Profile%20Views&color=blue&style=flat" />
-</p>
+<a href="https://github.com/karunasagar682-svg">
+<img src="https://img.shields.io/badge/GitHub-Explore_My_Work-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
-<p align="center">
-  Thanks for visiting my profile! 😊
-</p>
+<br/><br/>
+
+### 💡 "Keep Learning. Keep Building. Keep Innovating."
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:667eea,50:764ba2,100:f64f59&height=120&section=footer" />
+
+</div>
